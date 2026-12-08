@@ -1,169 +1,60 @@
-# Minimal Developer Portfolio
+# Mukesh Reddy Godumagadda — Portfolio
 
-A production-ready developer portfolio template by **CodeTemplateLab** built with React, Vite, Tailwind CSS, Framer Motion, and lucide-react.
+Personal portfolio for Mukesh Reddy Godumagadda, a Senior Java Backend Engineer based in Toronto, Ontario, Canada. The site highlights his professional experience, technical skills, selected work, resume, and contact details.
 
-This template is designed for marketplace buyers who want a clean, modern, and minimal portfolio they can customize quickly.
+## Technology
 
-## Project Overview
-
-- Minimal and developer-focused UI
-- Large whitespace and balanced spacing
-- Neutral color palette with subtle visual texture
-- Smooth Framer Motion entrance and scroll reveal animations
-- Responsive layout optimized for desktop, laptop, tablet, and mobile
-- Data-driven customization through dedicated configuration files
-
-## Live Demo
-
-- https://minimal-developer-portfolio-iota.vercel.app/
-
-## Tech Stack
-
-- React
-- Vite
+- React 19 and JavaScript
+- Vite 7
 - Tailwind CSS
 - Framer Motion
-- lucide-react
+- Lucide React
 
-## Installation Guide
+Use Node.js 20.19 or newer, or 22.12 or newer, with npm.
+
+## Run locally
 
 ```bash
 npm install
-```
-
-If needed, install key UI dependencies directly:
-
-```bash
-npm install framer-motion lucide-react
-```
-
-Run the development server:
-
-```bash
 npm run dev
 ```
 
-## Build Instructions
+Vite prints a local URL in the terminal, usually `http://localhost:5173`.
+
+## Available commands
 
 ```bash
-npm run build
+npm run dev      # Start the development server
+npm run build    # Create a production build in dist/
+npm run preview  # Preview the production build locally
+npm run lint     # Run ESLint
 ```
 
-Preview production build:
-
-```bash
-npm run preview
-```
-
-## Customization Guide
-
-Edit developer information:
-
-- `src/data/profile.js`
-
-Edit projects:
-
-- `src/data/projects.js`
-
-Edit skills:
-
-- `src/data/skills.js`
-
-Edit experience timeline:
-
-- `src/data/experience.js`
-
-## Portfolio Sections
-
-- Navbar
-- Hero Section
-- About Section
-- Experience Section
-- Skills Section
-- Projects Section
-- Contact Section
-- Footer
-
-Each section is implemented as a separate component in `src/sections`.
-
-## Project Structure
+## Project structure
 
 ```text
-Minimal Developer Portfolio/
-  public/
-    favicon.svg
-  src/
-    assets/
-      placeholder-sources.md
-    components/
-      ui/
-        ButtonLink.jsx
-        ProjectCard.jsx
-        Reveal.jsx
-        SectionHeading.jsx
-        SkillCard.jsx
-        SkillIcon.jsx
-    data/
-      experience.js
-      profile.js
-      projects.js
-      skills.js
-    sections/
-      About.jsx
-      Contact.jsx
-      Experience.jsx
-      Footer.jsx
-      Hero.jsx
-      Navbar.jsx
-      Projects.jsx
-      Skills.jsx
-    styles/
-      theme.css
-    App.jsx
-    index.css
-    main.jsx
-  index.html
-  package.json
-  postcss.config.js
-  tailwind.config.js
-  vite.config.js
+public/                 Static assets, profile photo, and downloadable resume
+src/
+  components/ui/        Reusable buttons, cards, and reveal components
+  data/                 Profile, experience, skills, and selected-work content
+  sections/             Navbar, hero, about, experience, skills, projects, contact, footer
+  styles/               Theme and global styles
+  App.jsx               Page composition
+  index.css             Tailwind setup and shared component styles
+index.html              Page metadata and document shell
 ```
 
-### Folder Notes
+## Updating portfolio content
 
-- `src/components` -> reusable UI components
-- `src/sections` -> page sections and layout composition
-- `src/data` -> buyer-editable content files
-- `src/styles` -> theme tokens and global visual behaviors
-- `src/assets` -> placeholder asset documentation and local media slot
+- `src/data/profile.js` — name, headline, contact links, navigation, and introduction
+- `src/data/experience.js` — roles, dates, locations, summaries, and technologies
+- `src/data/skills.js` — skill categories and technologies
+- `src/data/projects.js` — selected professional work
+- `public/mukesh-reddy-profile.jpg` — profile photo displayed on the home page
+- `public/Mukesh_Reddy_Godumagadda_Resume.pdf` — resume linked from the site
 
-## Placeholder Images
+The selected-work cards describe professional contributions in generalized terms. They are not independent demonstration projects, and they omit confidential implementation details. Independent demo projects can be added here after they have been built and published separately.
 
-This template uses free placeholder images from:
+## Attribution and reuse
 
-- https://picsum.photos
-
-You can also replace them with:
-
-- https://images.unsplash.com
-- https://pexels.com
-
-Current placeholder image URLs are defined in:
-
-- `src/data/profile.js`
-- `src/data/projects.js`
-
-## Responsive Targets
-
-Designed for the following viewport widths:
-
-- 320px
-- 375px
-- 768px
-- 1024px
-- 1440px
-
-## Notes for Buyers
-
-- Contact form is UI-only by default and ready to connect with Formspree, EmailJS, or a custom backend.
-- Replace demo/GitHub URLs in `src/data/projects.js` before publishing.
+This portfolio is adapted from the **Minimal Developer Portfolio** starter by [CodeTemplateLab](https://github.com/codetemplatelab/minimal-developer-portfolio). The original source repository did not show a license file when reviewed. Attribution is retained here; confirm reuse permission with the template owner before making this repository public or redistributing the adapted source.
