@@ -26,12 +26,12 @@ export const profile = {
   },
   about: {
     biography: [
-      'I have 7+ years of experience building and supporting enterprise applications, with a focus on Java backend development.',
+      'I have 8+ years of experience building and supporting enterprise applications, with a focus on Java backend development.',
       'My work includes Spring Boot microservices, payroll processing workflows, Kafka messaging, relational data, production support, and cloud-native deployments. I have also contributed to React-based interfaces as part of teams where my work was primarily backend-focused.',
     ],
     technologyFocus: ['Java', 'Spring Boot', 'Microservices', 'Kafka', 'OpenShift'],
     careerSummary:
-      'Backend engineer with 7+ years of experience developing and supporting enterprise platforms, distributed services, and cloud-native applications.',
+      'Backend engineer with 8+ years of experience developing and supporting enterprise platforms, distributed services, and cloud-native applications.',
   },
   contactIntro: 'For professional opportunities and engineering conversations, reach out using the links below.',
   footerMessage: 'Senior Java Backend Engineer · Toronto, Ontario, Canada',
